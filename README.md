@@ -2,32 +2,9 @@
 
 Programa em COBOL que lê um arquivo de lançamentos, recusa os inválidos com o motivo e gera o extrato e o saldo de cada conta. Roda no terminal, de uma vez só, como os processamentos noturnos dos bancos.
 
-Trecho do extrato gerado com os dados de exemplo:
+![Terminal com o resumo do lote, 16 lançamentos aceitos e 12 recusados, e a lista de recusas com os motivos](capturas/lote.png)
 
-```text
-EXTRATO DE CONTA CORRENTE                             PERIODO      01/12/2026 A 31/12/2026
-AGENCIA 0001   CONTA 20817-5   OTAVIO LIMA EXEMPLO
-
-DATA        NSU     HISTORICO                                   VALOR               SALDO
-SALDO ANTERIOR                                                                    150,75-
-03/12/2026  001004  MERCADO                                    300,00-             450,75-
-07/12/2026  001005  SALARIO                                  2.800,00            2.349,25
-15/12/2026  001016  LOJA DE MOVEIS                             649,00-           1.700,25
-23/12/2026  001027  PRESENTE DE NATAL                          199,90-           1.500,35
-TOTAL DE CREDITOS                                                               2.800,00
-TOTAL DE DEBITOS                                                                1.148,90-
-SALDO FINAL                                                                     1.500,35
-LIMITE CONTRATADO                                                                 500,00
-```
-
-E das recusas:
-
-```text
-  LINHA  COD  MOTIVO                              REGISTRO ORIGINAL
-      8  R05  DIGITO DA CONTA NAO CONFERE         100100720817820261208C0000000012000PIX RECEBIDO
-     11  R03  NSU REPETIDO                        100100947026020261206D0000000005000RECARGA DE CELULAR
-     13  R12  SALDO E LIMITE INSUFICIENTES        100101147026020261214D0000000015000COMPRA NO DEBITO
-```
+![Terminal com o extrato de duas contas: data, histórico, valor e saldo de cada lançamento](capturas/extrato.png)
 
 Todas as pessoas, contas e valores são inventados. Os textos não têm acento porque cada campo ocupa um número fixo de posições.
 
