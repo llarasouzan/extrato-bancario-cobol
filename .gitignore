@@ -1,0 +1,6 @@
+bin/
+saida/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
