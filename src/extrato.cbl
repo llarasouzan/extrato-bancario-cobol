@@ -178,7 +178,7 @@
            05 FILLER              PIC X(02) VALUE SPACES.
            05 LM-SALDO            PIC ZZ.ZZZ.ZZZ.ZZ9,99-.
        01  LIN-VALOR.
-           05 LV-TEXTO            PIC X(66).
+           05 LV-TEXTO            PIC X(67).
            05 LV-VALOR            PIC ZZZ.ZZZ.ZZZ.ZZZ.ZZ9,99-.
        01  LIN-RECUSA.
            05 LR-LINHA            PIC Z(06)9.
